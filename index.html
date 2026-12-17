@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Semester Projects</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #d6d6d6;
+            color: #333;
+        }
+
+        /* HEADER */
+
+        header {
+            background-color: #315c3b;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #f6d88a;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background: #eeeeee;
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #315c3b;
+            font-weight: 600;
+            margin: 0 18px;
+        }
+
+        nav a:hover {
+            color: #b16b34;
+        }
+
+        /* PROJECT GRID */
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+            padding: 45px 8%;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        /* PROJECT CARDS */
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* PROJECT IMAGES */
+
+        .project-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* VIRGIL IMAGE - SHOW ENTIRE PHOTO */
+
+        .virgil-image {
+            object-fit: contain !important;
+            object-position: center center;
+            background-color: #eeeeee;
+        }
+
+        /* PROJECT TITLES */
+
+        .project-info {
+            padding: 20px;
+        }
+
+        .project-info h3 {
+            color: #315c3b;
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .project-info p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #203d28;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer p {
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 700px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 13px;
+            }
+
+            .projects-container {
+                grid-template-columns: 1fr;
+                padding: 25px 6%;
+            }
+
+            .project-card img {
+                height: 240px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>MY SEMESTER PROJECTS</h1>
+        <p>Creativity • Learning • Web Development</p>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="#projects">Projects</a>
+        <a href="#footer">About</a>
+    </nav>
+
+    <!-- PROJECTS -->
+
+    <section class="projects-container" id="projects">
+
+        <!-- PROJECT 1: VIRGIL ABLOH -->
+
+        <div class="project-card">
+
+            <img
+                class="virgil-image"
+                src="https://upload.wikimedia.org/wikipedia/commons/3/31/Virgil_Abloh_Paris_Fashion_Week_Autumn_Winter_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                alt="Full portrait of Virgil Abloh">
+
+            <div class="project-info">
+                <h3>Virgil Abloh Tribute</h3>
+
+                <p>
+                    A tribute to the fashion designer's life and legacy.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 2: PIZZA PARTY -->
+
+        <div class="project-card">
+
+            <img
+                src="https://www.saveur.com/uploads/2013/04/JTPSD2ONPYISBHIP4CJ5HDW55A_01.webp?auto=webp"
+                alt="Pizza">
+
+            <div class="project-info">
+                <h3>Pizza Party Survey</h3>
+
+                <p>
+                    A survey about pizza preferences and favorite toppings.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 3: PARALLAX -->
+
+        <div class="project-card">
+
+            <img
+                src="https://www.fastweb.com/uploads/article_photo/photo/2036641/10-ways-to-be-a-better-student.jpeg"
+                alt="Student studying">
+
+            <div class="project-info">
+                <h3>Student Motivation</h3>
+
+                <p>
+                    Tips for studying, nutrition, and brain health.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- PROJECT 4: FRESH & FLOUR -->
+
+        <div class="project-card">
+
+            <img
+                src="https://www.freshproduce.com/siteassets/images/various-f-and-v/collageoffruitandveg.jpg"
+                alt="Fresh fruits and vegetables">
+
+            <div class="project-info">
+                <h3>Fresh & Flour</h3>
+
+                <p>
+                    An online shop for fresh produce and baked goods.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer id="footer">
+
+        <p><strong>My Semester Project Portfolio</strong></p>
+        <p>HTML • CSS • JavaScript</p>
+
+    </footer>
+
+</body>
+</html>
